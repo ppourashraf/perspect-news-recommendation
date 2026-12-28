@@ -1,0 +1,53 @@
+name: Results differ from the paper
+description: You ran an experiment and the numbers do not match the paper.
+title: "[Results] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Small differences are expected between library versions and hardware, and GPU runs are not bit-for-bit repeatable.
+        See [docs/reproducing.md](https://github.com/ppourashraf/perspect-news-recommendation/blob/main/docs/reproducing.md) first.
+        Please do not paste real reader data or reader identifiers.
+  - type: dropdown
+    id: experiment
+    attributes:
+      label: Experiment
+      options:
+        - EB-NeRD (scripts/run_ebnerd.sh)
+        - Synthetic Syracuse (scripts/run_synthetic.sh)
+        - Local and non-local diagnostics (perspect-diagnostics)
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: The exact command you ran, including `--target-mode` if you set it, or the contents of the `_config.json` file the run wrote.
+      render: bash
+    validations:
+      required: true
+  - type: textarea
+    id: numbers
+    attributes:
+      label: Your numbers and the paper's
+      description: Paste the relevant rows of `_raw_results.csv` and name the table and row of the paper you compare with.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Python version, CPU or GPU model, and the output of `pip freeze`.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data preparation
+      description: For EB-NeRD, how you converted the dataset to the CSV format and where the locality labels came from.
+    validations:
+      required: false

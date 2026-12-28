@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "PerSpect code"
+type: software
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/ppourashraf/perspect-news-recommendation"
+abstract: >-
+  Research code for PerSpect, a hybrid news recommender that trains one
+  specialist model per combination of topic and locality and aligns the
+  specialists with cross-submodel contrastive learning (CSC and CSPC).
+keywords:
+  - news recommendation
+  - session-based recommendation
+  - contrastive learning
+  - recommender systems
+authors:
+  - {family-names: Pourashraf, given-names: Payam}
+preferred-citation:
+  type: conference-paper
+  title: "PerSpect: Perspective-aware Contrastive Learning for Hybrid News Recommendation"
+  authors:
+    - {family-names: Pourashraf, given-names: Payam}
+    - {family-names: Mansoury, given-names: Masoud}
+    - {family-names: Mobasher, given-names: Bamshad}
+  collection-title: "34th ACM Conference on User Modeling, Adaptation and Personalization (UMAP '26)"
+  conference:
+    name: "34th ACM Conference on User Modeling, Adaptation and Personalization (UMAP '26)"
+    city: Gothenburg
+    country: SE
+  year: 2026
+  doi: 10.1145/3774935.3812713

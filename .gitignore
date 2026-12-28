@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Editors and notebooks
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Data and run outputs stay out of the repository.
+# Only the made-up sample is tracked.
+/data/
+/outputs/
+*.csv
+*.tar.gz
+*.parquet
+!sample_data/sample_clicks.csv

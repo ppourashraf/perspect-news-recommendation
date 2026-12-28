@@ -1,0 +1,8 @@
+# Store text files with LF line endings on every platform, so that a checkout
+# is the same everywhere. The tests compare the sample CSV with freshly
+# generated output.
+* text=auto eol=lf
+*.csv text eol=lf
+
+# Keep the made-up sample out of GitHub's language statistics and collapse it in diffs.
+sample_data/*.csv linguist-generated=true

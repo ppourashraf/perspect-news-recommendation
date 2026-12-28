@@ -1,0 +1,10 @@
+# The oldest dependency versions the package supports: the lower bounds in
+# pyproject.toml, pinned. CI runs the test suite against them on the oldest
+# supported Python:
+#
+#     pip install -e ".[dev]" -c tests/constraints-oldest.txt
+numpy==1.26
+pandas==2.2
+scipy==1.13
+scikit-learn==1.5
+torch==2.2

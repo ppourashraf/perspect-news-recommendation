@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: The paper
+    url: https://doi.org/10.1145/3774935.3812713
+    about: Method, experiments and results.
